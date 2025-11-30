@@ -1,0 +1,176 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f0db67ac;
+  overflow-x: hidden; 
+}
+
+.headmain {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.head h1 {
+  font-size: clamp(2rem, 5vw, 4rem); 
+  margin: 0 0 20px 0;
+  line-height: 1.1;
+}
+
+.rationale {
+  max-width: 900px; 
+  margin: 0 auto;
+}
+
+.rationale h3 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.rationale p {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.datediv {
+  text-align: center;
+  color: #666;
+  margin-bottom: 60px;
+}
+
+.datediv h5 {
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+
+.g1 {
+  display: flex;
+  flex-direction: row-reverse; 
+  gap: 30px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto 80px auto;
+}
+
+.g1 > img {
+  flex: 0 0 70%; 
+  border-radius: 30px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+
+}
+
+.text1 {
+  flex: 1; 
+}
+
+.text1 h4 {
+  font-size: clamp(1.5rem, 3vw, 3rem);
+  margin: 0;
+  line-height: 1.2;
+}
+
+
+.g2, .g3 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto 60px auto;
+}
+
+.g2 img, .g3 img {
+  flex: 0 0 40%; 
+  border-radius: 10px;
+}
+
+.text2, .text3 {
+  flex: 1; 
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.6;
+}
+
+
+.a h2, .last h2 {
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin-bottom: 20px;
+}
+
+.last {
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  text-align: center;
+}
+
+.last p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+
+.lastimg {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto 100px auto;
+  align-items: flex-start; 
+}
+
+.lastimg > div {
+  flex: 1; 
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.lastimg img {
+  border-radius: 10px;
+  margin-bottom: 15px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.lastimg h3 {
+  font-size: 1rem;
+  font-weight: normal;
+  color: #444;
+  line-height: 1.4;
+}
+.ref{
+    text-align: center;
+}
+.end{
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+  .g1, .g2, .g3, .lastimg {
+    flex-direction: column; 
+  }
+  
+  .g1 > img, .g2 img, .g3 img {
+    width: 100%;
+    flex: auto;
+  }
+
+  .head h1 { font-size: 2.5rem; margin-left: 0; }
+}
